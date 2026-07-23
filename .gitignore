@@ -1,0 +1,10 @@
+# Workspace state (auto-generated, don't commit)
+openclaw-workspace-state.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.env

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "skills": {
+    "@jacky1n7/openclaw-tavily-search": {
+      "version": "0.1.0",
+      "installedAt": 1783392915193,
+      "ownerHandle": "jacky1n7"
+    },
+    "@steipete/github": {
+      "version": "1.0.0",
+      "installedAt": 1783392918411,
+      "ownerHandle": "steipete"
+    },
+    "@matrixy/agent-browser-clawdbot": {
+      "version": "0.1.0",
+      "installedAt": 1783392922182,
+      "ownerHandle": "matrixy"
+    },
+    "@lhanyun/tencentcloud-lighthouse-skill": {
+      "version": "1.0.2",
+      "installedAt": 1783392926284,
+      "ownerHandle": "lhanyun"
+    },
+    "@shawnminh/tencent-cos-skill": {
+      "version": "1.1.8",
+      "installedAt": 1783392929934,
+      "ownerHandle": "shawnminh"
+    },
+    "@wemeeting/tencent-meeting-skill": {
+      "version": "1.0.11",
+      "installedAt": 1783392934478,
+      "ownerHandle": "wemeeting"
+    },
+    "@fmls/web-tools-guide": {
+      "version": "1.0.2",
+      "installedAt": 1783392938603,
+      "ownerHandle": "fmls"
+    },
+    "@pskoett/self-improving-agent": {
+      "version": "4.0.1",
+      "installedAt": 1783392942504,
+      "ownerHandle": "pskoett"
+    },
+    "find-skill-skillhub": {
+      "version": "1.0.2",
+      "installedAt": 1783392944709
+    },
+    "tencent-docs": {
+      "version": "1.0.40",
+      "installedAt": 1783392947238
+    },
+    "image-prompt-skill": {
+      "version": "1.0.15",
+      "installedAt": 1784777003193
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "skills": {
+    "find-skill-skillhub": {
+      "name": "find skill",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=find-skill-skillhub",
+      "source": "community",
+      "version": "1.0.2",
+      "installedAt": "2026-07-07T02:55:44Z"
+    },
+    "tencent-docs": {
+      "name": "腾讯文档 TENCENT DOCS",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=tencent-docs",
+      "source": "community",
+      "version": "1.0.40",
+      "installedAt": "2026-07-07T02:55:47Z"
+    },
+    "image-prompt-skill": {
+      "name": "提示词生成大师",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=image-prompt-skill",
+      "source": "community",
+      "version": "1.0.15",
+      "installedAt": "2026-07-23T03:23:23Z"
+    }
+  }
+}
